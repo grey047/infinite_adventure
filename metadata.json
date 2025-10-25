@@ -1,0 +1,5 @@
+{
+  "name": "Infinite Adventure Engine",
+  "description": "A text-based, choose-your-own-adventure game powered by Gemini, available in English and Chinese. Every choice generates a new part of the story and a unique, style-consistent image, with a dynamic inventory and quest log.",
+  "requestFramePermissions": []
+}
